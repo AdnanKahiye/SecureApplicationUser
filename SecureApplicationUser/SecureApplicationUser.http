@@ -1,0 +1,6 @@
+@SecureApplicationUser_HostAddress = http://localhost:5029
+
+GET {{SecureApplicationUser_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
